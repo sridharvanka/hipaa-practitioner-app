@@ -27,12 +27,12 @@ export default function TopNav({ active, onNavigate, maxWidth = 1180 }: TopNavPr
       }}
     >
       <div
-        className="mx-auto flex items-center justify-between gap-6 px-8"
+        className="mx-auto flex flex-wrap items-center justify-between gap-x-6 gap-y-3 px-4 sm:px-8"
         style={{ maxWidth, paddingTop: 15, paddingBottom: 15 }}
       >
         <button
           onClick={() => onNavigate("origins")}
-          className="flex items-baseline gap-3 cursor-pointer bg-transparent border-none p-0"
+          className="flex flex-wrap items-baseline gap-x-3 gap-y-1 cursor-pointer bg-transparent border-none p-0 text-left"
         >
           <span className="font-extrabold text-[15px] tracking-[0.06em]" style={{ color: "var(--ink)" }}>
             HIPAA<span style={{ color: "var(--accent)" }}>·</span>WATCH
@@ -41,7 +41,7 @@ export default function TopNav({ active, onNavigate, maxWidth = 1180 }: TopNavPr
             Compliance &amp; Technology
           </span>
         </button>
-        <nav className="flex items-center gap-[26px]">
+        <nav className="flex flex-wrap items-center gap-x-5 gap-y-2 sm:gap-[26px]">
           {LINKS.map((link) => {
             const isActive = link.key === active;
             const isAdvisor = link.key === "advisor";
